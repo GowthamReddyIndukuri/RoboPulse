@@ -1,0 +1,33 @@
+
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# macOS files
+.DS_Store
+
+# Dataset and local database
+data/*.csv
+data/*.db
+
+# Trained model artifacts
+ml/saved_model/*.joblib
+
+# Logs
+*.log
+
+# IDE settings
+.vscode/
+.idea/
+# Local backup files
+frontend/app_backup.py
